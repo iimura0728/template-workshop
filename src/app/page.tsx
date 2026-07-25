@@ -2,6 +2,7 @@ import { Profile } from "@/components/Profile";
 import { Skills } from "@/components/Skills";
 import { Projects } from "@/components/Projects";
 import { Contact } from "@/components/Contact";
+import { ContactForm } from "@/components/ContactForm";
 
 const Home = () => {
   return (
@@ -10,6 +11,7 @@ const Home = () => {
       <Skills />
       <Projects />
       <Contact />
+      <ContactForm />
     </div>
   );
 };
